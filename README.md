@@ -19,7 +19,7 @@ This project provides code for breast cancer subtype classification using whole 
 
 ### 1. Create Conda Environment
 
-First, create a conda environment named `clwd` with Python 3.8:
+First, create a conda environment named `breast` with Python 3.8:
 
 ```bash
 conda create -n breast python=3.8
